@@ -53,4 +53,4 @@ Pada program ini, higher-order function digunakan untuk mengolah data mata kulia
 
 ## 6. Pernyataan Penggunaan AI
 
-AI digunakan sebagai alat bantu dalam memahami konsep pemrograman Dart, menyusun struktur program, dan membantu proses pemeriksaan kode. Implementasi program, pengujian, serta verifikasi hasil dilakukan secara langsung oleh mahasiswa.
+Di gunakan dalam pembuatan source code dan penyusunan essai
